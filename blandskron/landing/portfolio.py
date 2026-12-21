@@ -104,9 +104,9 @@ KRON_PROJECTS = (
         "Construyo un espacio de estimación colaborativa con sesiones en tiempo real y revelado de votos por facilitación.",
         "El historial registra 1.0.1 como actualización de mantenimiento y distingue cambios sin publicar. La presentación enlaza una demostración grabada del recorrido de estimación.",
         ("Django", "Channels", "Redis"), "Historial · 1.0.1",
-        "https://github.com/Blandskron/KronPlan",
-        "https://github.com/Blandskron/KronPlan/blob/main/CHANGELOG.md",
-        "https://blandskron.github.io/KronPlan/#video", "Ver demostración grabada",
+        "https://github.com/blandskron-education/KronPlan",
+        "https://github.com/blandskron-education/KronPlan/blob/main/CHANGELOG.md",
+        "https://blandskron-education.github.io/KronPlan/#video", "Ver demostración grabada",
         image_alt="Sala de estimación de KronPlan con la mesa de votación y la baraja",
         detail_points=(
             "Una persona facilitadora crea la sala y comparte un enlace para que el equipo participe como invitado.",
